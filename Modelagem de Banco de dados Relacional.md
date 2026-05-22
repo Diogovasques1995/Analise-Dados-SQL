@@ -22,5 +22,5 @@ CREATE TABLE Pagamentos (
     nome_orgao_superior NVARCHAR(255),
     valor_pagamento FLOAT -- Tipo definido como Float para suportar conversão de decimais
 );
-
-![Diagrama do Banco](./diagramabanco.png)
+```
+![Diagrama do Banco](diagramabanco.png)
