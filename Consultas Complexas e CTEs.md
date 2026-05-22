@@ -1,6 +1,3 @@
-### 3. README: Consultas Complexas e CTEs
-**Sugestão de nome de arquivo:** `03_Analises_Complexas.md`
-
 # 🔍 Etapa 3: Consultas Avançadas e Inteligência de Dados
 
 Com os dados limpos, foram desenvolvidas queries para responder perguntas de negócio complexas, utilizando técnicas avançadas de agrupamento e CTEs.
