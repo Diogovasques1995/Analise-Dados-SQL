@@ -1,7 +1,7 @@
 ### 4. README: Camada de Abstração com Views
 **Sugestão de nome de arquivo:** `04_Abstracao_e_Views.md`
 
-```markdown
+markdown
 # 🖼️ Etapa 4: Camada de Abstração (Views)
 
 Para facilitar o consumo de dados por ferramentas de BI (Power BI/Tableau) ou analistas de negócio, foram criadas **Views** (Visões).
@@ -21,3 +21,4 @@ SELECT
     V.orgao_solicitante,
     (ISNULL(V.valor_total_diarias, 0) + ISNULL(V.valor_total_passagens, 0)) AS Custo_Total_Viagem
 FROM Viagens V;
+```
