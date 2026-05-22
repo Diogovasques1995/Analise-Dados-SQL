@@ -1,5 +1,4 @@
-
-```markdown
+markdown
 # ⚙️ Etapa 2: Pipeline de ETL e Data Cleaning
 
 Dados reais raramente estão prontos para análise. Esta seção documenta os desafios técnicos encontrados ao importar arquivos CSV e como foram resolvidos via T-SQL.
